@@ -1,0 +1,39 @@
+# Secrets - never commit
+.env
+*.env
+.env.*
+!.env.example
+*.env.txt
+secrets.toml
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Node
+node_modules/
+
+# Logs and runtime output
+*.log
+logs/
+
+# OS / editor / temp
+.DS_Store
+Thumbs.db
+.vscode/
+~$*
+*.crdownload
+
+# Project-specific
+models/
+/config.py
+/ehr_processor.py
+/prediction_service.py
+/vector_db.py
+backend/testjuly9.py
+frontend/build/

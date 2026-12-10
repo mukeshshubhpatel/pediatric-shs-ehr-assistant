@@ -1,0 +1,28 @@
+📁 Project Structure
+│
+├── 📁 backend/
+│   ├── 📄 app.py                    # Main Flask entry point
+│   ├── 📄 config.py                 # Configuration & environment variables
+│   ├── 📄 vector_db.py              # Pinecone operations (indexing, querying)
+│   ├── 📄 llm_service.py            # OpenAI integration & prompt engineering
+│   ├── 📄 ehr_processor.py          # EHR data loading & preprocessing
+│   ├── 📄 prediction_service.py     # ML risk prediction model
+│   ├── 📄 rag_chain.py              # RAG retrieval + generation pipeline
+│   ├── 📄 clinician_tools.py        # Clinician-specific analytics & reports
+│   ├── 📄 requirements.txt          # Python dependencies
+│   └── 📄 .env                      # Environment variables (API keys)
+│
+├── 📁 frontend/
+│   ├── 📁 src/
+│   │   ├── 📄 App.js                # Main React component
+│   │   ├── 📄 Chatbot.js            # Chat interface component
+│   │   ├── 📄 ClinicianDashboard.js # Clinician view component
+│   │   ├── 📄 EHRSync.js            # EHR data upload & sync
+│   │   ├── 📄 api.js                # API client for backend
+│   │   └── 📄 styles.css            # Styling
+│   ├── 📄 package.json              # Node dependencies
+│   └── 📄 index.html
+│
+└── 📁 scripts/
+    ├── 📄 index_ehr_to_pinecone.py  # Initial indexing script
+    └── 📄 train_risk_model.py       # ML model training script
