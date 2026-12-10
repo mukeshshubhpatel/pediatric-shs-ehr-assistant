@@ -1,5 +1,13 @@
 # Pediatric Secondhand-Smoke EHR Assistant
 
+## Summary
+
+**The problem:** Children exposed to secondhand smoke suffer more asthma, ear infections and ED visits. Clinicians rarely have time to spot the highest-risk families, and parents need practical, personalised guidance.
+
+**What this project does:** A prototype that links (synthetic) pediatric health records to two tools. One is a parent chatbot that gives evidence-based advice tailored to the child. The other is a clinician dashboard that ranks high-risk children, summarises each record with an LLM, predicts risk with a machine-learning model, and suggests interventions and follow-up.
+
+**Built with:** Python, Flask, React, OpenAI (gpt-4o-mini), Pinecone, scikit-learn (Random Forest).
+
 A full-stack prototype that connects pediatric EHR data with an LLM + RAG assistant for
 **secondhand-smoke (SHS) exposure in children**. It serves two users:
 
